@@ -13,22 +13,6 @@ _symbol = int(input("how many symbol you want:\n"))
 _numbers = int(input("how many numbers you want:\n"))
 
 
-
-# password = ""
-#
-# for char in range(0,_letters):
-#     password += random.choice(letters)
-#
-# for char in range(0,_symbol):
-#     password += random.choice(symbols)
-#
-#
-# for char in range(0,_numbers):
-#     password += random.choice(numbers)
-#
-# print(password)
-
-
 password_list=[]
 
 for char in range(0,_letters):
@@ -40,9 +24,9 @@ for char in range(0,_symbol):
 for char in range(0,_numbers):
     password_list += random.choice(numbers)
 
-print(password_list)
+# print(password_list)
 random.shuffle(password_list)
-print(password_list)
+# print(password_list)
 #
 password = ""
 #
@@ -54,9 +38,7 @@ for char in password_list:
 print(f"your password is :{password}")
 
 
-# for number in range(1,4):
-#     print(number)
-#
+
 
 
 # import random
@@ -105,11 +87,6 @@ print(f"your password is :{password}")
 
 
 
-# my_num=[2,4,5,4,6,4,33,23,44,35,65,76,87,9,89,76,5,98,31,9,7,66,]
-#
-# print(my_num)
-# print(my_num.copy())
-# print(my_num.pop(21))
 
 
 
